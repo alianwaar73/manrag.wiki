@@ -210,11 +210,11 @@ target/release/manrag search 'grep --manrag-nonexistent-option'
 
 The [full-index run](https://github.com/alianwaar73/manrag/wiki/Evaluation#m17-ranked-search-23-december-2026) cleared the exploratory target. Keep local JSON from `target/release/examples/evaluate` private because it contains source paths. The same version number may appear on older M1 development builds. Check `manrag search --help` after reinstalling.
 
-### Release after review
+### First pre-release
 
 See the [release guide](https://github.com/alianwaar73/manrag/blob/main/docs/RELEASING.md) and [changelog](https://github.com/alianwaar73/manrag/blob/main/CHANGELOG.md). Use MAJOR.MINOR.PATCH. During 0.x, use a patch release for compatible fixes and a minor release for features or breaking changes, including migration steps as needed. After 1.0, breaking changes require a new major release.
 
-Only tag the approved release commit on `main` after its checks pass. For 0.1.0, use `v0.1.0`. Wait for the tag checks, then publish the GitHub source release manually.
+[manrag 0.1.0](https://github.com/alianwaar73/manrag/releases/tag/v0.1.0) was published as a GitHub pre-release from the [reviewed release commit](https://github.com/alianwaar73/manrag/commit/291d7e54a5d1f19b1d0dcdb9049d6c0725bdce4c).
 
 ## Checks for every increment
 

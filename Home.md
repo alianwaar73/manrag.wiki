@@ -2,7 +2,7 @@
 
 `manrag` is an offline Rust CLI for exploring the Linux manuals installed on your machine. Its first target is a Lenovo ThinkPad X240 running Ubuntu. The project wiki tracks what we are building, how it works and what we have verified.
 
-**M1 merged in [PR #1](https://github.com/alianwaar73/manrag/pull/1).** [Ranked search](https://github.com/alianwaar73/manrag/wiki/M1-Implementation-Plan#m17-ranked-search-and-evaluation) works offline using an index built from the manuals installed on your machine. The first release, 0.1.0, is pending.
+**M1 merged in [PR #1](https://github.com/alianwaar73/manrag/pull/1).** [Ranked search](https://github.com/alianwaar73/manrag/wiki/M1-Implementation-Plan#m17-ranked-search-and-evaluation) works offline using an index built from the manuals installed on your machine. [manrag 0.1.0](https://github.com/alianwaar73/manrag/releases/tag/v0.1.0) is available as a GitHub pre-release.
 
 ## Start here
 
@@ -21,9 +21,9 @@
 
 `manrag search 'what does -r do for grep?'` shows ranked excerpts with the manual, section, heading, source path and chunk ID. The existing M1.6 index works without a rebuild.
 
-## Before releasing 0.1.0
+## Pre-release 0.1.0
 
-The [PR checks](https://github.com/alianwaar73/manrag/actions/runs/51378672244) and [merge checks](https://github.com/alianwaar73/manrag/actions/runs/51378833464) passed. Review the [X240 results](https://github.com/alianwaar73/manrag/wiki/Evaluation#m17-ranked-search-23-december-2026) and confirm that [Rust CI](https://github.com/alianwaar73/manrag/actions/workflows/ci.yml) passes on the release commit. The [release guide](https://github.com/alianwaar73/manrag/blob/main/docs/RELEASING.md) explains tagging and publication.
+The [first pre-release](https://github.com/alianwaar73/manrag/releases/tag/v0.1.0) includes offline retrieval and the [index writer lock fix](https://github.com/alianwaar73/manrag/pull/2). See [installation instructions](https://github.com/alianwaar73/manrag/blob/v0.1.0/README.md#install-manrag-010), the [X240 results](https://github.com/alianwaar73/manrag/wiki/Evaluation#m17-ranked-search-23-december-2026) and [release PR #3](https://github.com/alianwaar73/manrag/pull/3).
 
 The index lives in the user's XDG data directory. Retrieval must work offline without a model, elevated privileges or a background service. The [roadmap](https://github.com/alianwaar73/manrag/blob/main/docs/ROADMAP.md) places optional answer generation in M2.
 
